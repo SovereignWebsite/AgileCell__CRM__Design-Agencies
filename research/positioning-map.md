@@ -99,32 +99,50 @@ Conclusion for the lead: West London proper has very few independent, design-led
 | P2 | Amarca | Albufeira | Local businesses: restaurant, gym, construction, landscape architect | Identity, naming, packaging, web design | Web design; Shopify set-up; in-house build not stated | None | Not stated | B, A: steady identity-plus-website work, no AI | None | 10 | https://amarca.pt/en/ (latest project image March 2026); English and Portuguese |
 | P3 | Navia Digital | Tavira (lead) | Tavira, Loulé, Albufeira, Portimão businesses (lead) | Branding (lead) | Web design (lead) | Unknown | Not stated | B, A if active | Unknown | 8 | https://naviadigital.com/en/about-us/ (lead; not verified, site blocked fetch) |
 | P4 | loaded.pt | Portimão (lead) | Not verified | Logos, branding (lead) | Sites, shops, web apps on Next.js, Astro, Webflow (lead) | Unknown | 25+ projects (lead) | A | Builds | 7 | https://loaded.pt/ (lead; our fetch hit a verification screen) |
-| P5 | Dengun | Faro, with Lisbon | 500 clients (lead, Postal); partnerships in real estate, tourism, technology | Integrated marketing | Web and mobile apps | Aims to be "a benchmark AI-driven growth agency in Iberia"; AI Hub | More than 50 (lead): above our range | Partner or reseller, not a design studio needing a builder | Medium: builds and productises its own frameworks | 6 | https://www.essential-business.pt/2025/10/17/jorge-cabaco-appointed-new-executive-director-of-dengun-agency/ (17 Oct 2025) |
+| P5 | Dengun | Faro, with Lisbon | 500 clients (lead, Postal do Algarve) | Integrated marketing | Web and mobile apps | Launched a "Dengun AI Hub" for AI adoption (Postal do Algarve headline) | More than 50 (lead): above our range | Reseller or strategic partner, not a studio needing a builder | Medium: builds and productises its own frameworks | 6 | https://postal.pt/economia/nova-aposta-da-dengun-facilita-adocao-de-inteligencia-artificial-nas-empresas/ ; https://postal.pt/economia/servicos-digitais-do-algarve-para-o-mundo-dengun-atinge-barreira-dos-500-clientes/ (lead). A leadership article was dropped as a source because its address names a person |
 | P6 | Sueste Creative | Site data gives Lisboa; serves the Algarve and Lisbon | SMEs, hotels, holiday rentals, estate agents, restaurants, tours | Graphic design (lead) | Web design and development (lead) | Builds WhatsApp and web chatbots, AI agents, n8n or custom automation | Not stated | Little | High: competitor | 6 | https://sueste-creative.pt/en/services/ai-automation |
 | P7 | Arvora | São Brás de Alportel | Hospitality and property, high-enquiry service firms, founder-led businesses, Portugal and UK | Brand systems | Web design and development | Builds automation with Make, n8n and the Claude API | Not stated | Little; possible peer for UK and Portugal work | High: competitor | 5 | https://arvora.eu/ai-automation-portugal |
 | P8 | Algarve Creative Lab | Algarve (town not stated) | Local hospitality and tourism (inferred from examples) | Social content | Multilingual sites | Builds WhatsApp and web chatbots, AI-assisted social | Not stated | Little | High: competitor | 5 | https://www.algarvecreativelab.pt/ |
 
+| P9 | KOR Creatives | Faro (formerly LCPA Creative Agencies; sister company KOR Media) | Local and regional clients: a Faro pharmacy, a health fair, an education project backed by UNESCO and FCT (ChangEDU, incl. its website); an international campaign for Faro airport (Barlavento, 2025 awards) | Branding, editorial design, web design, digital marketing | Web design; in-house development not stated | Plans "um investimento significativo" in AI "em parceria com especialistas tecnológicos" (in partnership with technology specialists) | Not stated; "multidisciplinary team"; listed in the Top 5% best Portuguese SMEs (Barlavento) and a Great Place to Work | A, B, G: it has said publicly that it will build its AI with outside technology specialists | None seen | 15 | https://marketeer.sapo.pt/kor-creatives-a-forca-da-proximidade-no-marketing/ (8 May 2026); https://marketeer.sapo.pt/?p=396062 (ChangEDU, March 2026); https://www.barlavento.pt/kor-creatives-premios-lusofonos-criatividade-2025/ (search summary) |
+| P10 | Flow Productions | Faro (UAlg TEC Campus) and Lisbon | Municipalities (Faro, Loulé, Vilamoura), Universidade do Algarve, CCDR Algarve, Fujifilm, PGA TOUR Champions | Design, UX/UI, animation, audiovisual | Builds "sistemas, automações e infraestruturas digitais"; DesignRush lists WordPress, Node.js, Django | "MarTech & IA": AI search visibility, sales and marketing automation; an "AI Specialist" on the team | Under 49 (DesignRush, self-reported); founded 2019 | S, A for heavier builds; partly a peer | Medium: sells automation | 9 | https://flowproductions.pt/pt ; https://www.designrush.com/agency/profile/flow-productions |
+| P11 | Ideias Frescas | Faro (Rua de São Luís) | Not clear; clients listed include Beatrice Music, Jobers | Branding, logo, graphic design | Web design and programming, e-commerce, in-house | None | Under 49 (DesignRush); founded 1998 | A: AI features on top of its builds | Builds web | 8 | https://www.designrush.com/agency/profile/ideias-frescas (self-reported) |
+
+Algarve second pass (5 December 2026): searched Faro, Loulé, Lagos and Portimão in Portuguese and English. Faro has the only design studios of any size; in Loulé, Lagos and Portimão the search found individual freelancers (left out: private people) and directory pages, not studios. Unverified Faro leads for later: Atelier do Sul (communication design, Algarve; Portugal Resident article returned 403), Logo Factory (one listing says Faro, another Lisbon), Alpha Creative (Faro, listed with three collaborators).
+
 ## Ranked shortlist
 
-For the lead to put to Dinis. Scores are a guide built from the rows above, not facts.
+For the lead to put to Dinis. Scores are a guide built from the rows above, not facts. Updated after the Algarve second pass, 5 December 2026.
 
 | rank | agency | area | score | why | open with |
 |---|---|---|---|---|---|
-| 1 | Accept & Proceed | London | 14 | Design-led B Corp doing AI work for IBM, with its own site built outside: needs a builder, cares about ethics and governance | G and A: governed agentic builds for its AI and tech clients |
-| 2 | YeahNice | London | 13 | Lean brand studio with AI clients (Tavily, Nebius) and global brands, no build arm | B and S: launch sites and AI features behind its brand work |
-| 3 | J4G Design | West London | 12 | Very active one-person studio for independent businesses; capacity is its limit | S: more, bigger sites at fixed prices without hiring |
-| 4 | Margem Criativa | Algarve | 11 | Active since 2012, builds WordPress itself, talks about AI but sells none; built the Algarve Criativo portal | A: AI features for its SME clients; ask about the regional network |
-| 5 | Amarca | Algarve | 10 | Steady identity-plus-website work for local businesses, no AI | B and A: the build and AI layer behind its identities |
-| 6 | Shoreditch Design | London | 10 | Sells AI design to AI and fintech firms; engineering behind it is not stated | A and G: build what it designs |
-| 7 | Wholegrain Digital | London | 10 | Values match (sustainability, B Corp, ownership); builds WordPress itself, no AI yet | O and G: low-carbon, client-owned sites; AI only if it wants it |
-| 8 | Ragged Edge | London | 9 | Big challenger-brand rebrands need launch builds; larger, a stretch | S: launch builds |
-| 9 | Vinegar Creative | West London | 9 | Property and construction clients, no AI | A: enquiry and listing features for property clients |
-| 10 | Navia Digital | Algarve | 8 | Eastern Algarve marketing agency; not verified | Verify first |
+| 1 | KOR Creatives | Algarve (Faro) | 15 | Faro's established integrated agency; said in May 2026 it plans significant AI investment "in partnership with technology specialists". Close to a stated need for exactly our offer, on the Portugal team's doorstep | A and G: we are the technology partner for that AI investment |
+| 2 | Accept & Proceed | London | 14 | Design-led B Corp doing AI work for IBM, with its own site built outside: needs a builder, cares about ethics and governance | G and A: governed agentic builds for its AI and tech clients |
+| 3 | YeahNice | London | 13 | Lean brand studio with AI clients (Tavily, Nebius) and global brands, no build arm | B and S: launch sites and AI features behind its brand work |
+| 4 | J4G Design | West London | 12 | Very active one-person studio for independent businesses; capacity is its limit | S: more, bigger sites at fixed prices without hiring |
+| 5 | Margem Criativa | Algarve (Tavira) | 11 | Active since 2012, builds WordPress itself, talks about AI but sells none; built the Algarve Criativo portal | A: AI features for its SME clients; ask about the regional network |
+| 6 | Amarca | Algarve (Albufeira) | 10 | Steady identity-plus-website work for local businesses, no AI | B and A: the build and AI layer behind its identities |
+| 7 | Shoreditch Design | London | 10 | Sells AI design to AI and fintech firms; engineering behind it is not stated | A and G: build what it designs |
+| 8 | Wholegrain Digital | London | 10 | Values match (sustainability, B Corp, ownership); builds WordPress itself, no AI yet | O and G: low-carbon, client-owned sites; AI only if it wants it |
+| 9 | Ragged Edge | London | 9 | Big challenger-brand rebrands need launch builds; larger, a stretch | S: launch builds |
+| 10 | Vinegar Creative | West London (Hampton) | 9 | Property and construction clients, no AI | A: enquiry and listing features for property clients |
 
-Changes from the lead's top 10: I moved **Ronins** and **Fourseven Media** out, and **Dengun** and **Arvora** off the partner list, because their own sites show they build AI agents and automation themselves (sources in the rows). They sell what we sell. Dengun is worth a separate, strategic conversation (reseller or Iberian partner), not the "we build behind you" pitch. Arvora, which works in English for UK and Portugal clients, could be a peer for overflow work.
+Navia Digital (Algarve, 8) dropped out of the top 10: still unverified.
+
+### Peers and resellers (a different conversation)
+
+| agency | area | why a peer, not a partner target | possible conversation |
+|---|---|---|---|
+| Dengun | Algarve (Faro, Lisbon) | Over 50 staff, builds web and apps, runs its own AI Hub | Reseller or Iberian partner |
+| Arvora | Algarve (São Brás de Alportel) | Builds automation with Make, n8n and the Claude API; works in English for UK and Portugal clients | Overflow and UK-Portugal work |
+| Flow Productions | Algarve (Faro, Lisbon) | Sells MarTech and AI automation; strong public-sector client base | Heavier builds it cannot staff |
+
+### Competitors (sell what we sell)
+
+Ronins, Augustova (London); Fourseven Media (West London); Sueste Creative, Algarve Creative Lab (Algarve). Sources in their rows.
 
 ## Gaps for the next pass
-- The Algarve list has only two design-led studios that clearly need a builder. A second pass for brand and design studios in Faro, Loulé, Lagos and Portimão would help the Portugal team. One name from my own search to check: KOR Creatives, Faro (communication, design and marketing agency; only a Postal do Algarve headline seen, not verified).
+- Algarve second pass done (see under the Algarve table). Beyond Faro, the region has few studios; Loulé, Lagos and Portimão mostly have freelancers.
 - West London (Hammersmith, Chiswick, Kensington) has few design-led studios: most are small web shops that build themselves.
 - Size is "not stated" for most rows. Companies House filings would give a size band for the UK agencies; I have not used them yet.
 - Unverified rows (Origin, Dewsign, The Big A, Navia, loaded.pt) blocked our fetches; they need a person's browser or another source.
