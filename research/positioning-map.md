@@ -77,6 +77,20 @@ The main finding: the 23 candidates split in two. About half are **design-led** 
 | W6 | V Visuals | Richmond, TW9 | Clinics, dental and beauty, consultancies, startups | Branding, logo, 3D rendering | Web design and development | None | Not stated | A | Builds web | 7 | https://v-visuals.co.uk/ (latest dated projects 2023, review mentions 2024) |
 | W7 | The Big A | Fulham, SW6 | Hammersmith and Fulham businesses (lead) | Branding, brochures (lead) | Websites (lead) | Unknown | Not stated | B, A if active | Unknown | 7 | https://www.thebiga.co.uk/design-agency-hammersmith-fulham/ (lead; our fetch hit a verification screen) |
 
+### West London: more leads (not verified on their own sites)
+
+Searched on 5 December 2026 for Hammersmith, Chiswick, Fulham, Kensington, Notting Hill and Shepherd's Bush studios. Directories gave few design-led independents; none of these is verified yet, so none is scored.
+
+| lead | area | what the source says | size | source | status |
+|---|---|---|---|---|---|
+| Rufus Leonard | 77 Fulham Palace Road, W6 (Hammersmith) | UX/UI and branding agency, launched 1989 | "Midsize" per directory | https://clutch.co/agencies/design/uk/england/london?page=15 (search summary) | Own site did not resolve for us; likely builds digital itself and may be above our size range |
+| Ignis | Fulham, SW6 | Branding, packaging, graphic design, event marketing; founded 1989 | 43 employees (Independent Agencies directory) or 50 to 249 (The Manifest): sources disagree | https://themanifest.com/company/ignis | Address unconfirmed (two directories differ) |
+| iamnobilis | Notting Hill | Self-described strategic branding and design practice, over 20 years; branding, digital design, luxury retail | Not stated | https://creativepool.com/iamnobilis/ (self-published profile; returned 403 to our fetch, read via search summary) | Unverified |
+
+Ruled out: Barretto, which one search summary placed in SW6, is in fact a design studio in Oakland, California (Clutch profile, https://clutch.co/profile/barretto). Pentagram (Notting Hill area) and Pearlfisher are far above our size range.
+
+Conclusion for the lead: West London proper has very few independent, design-led studios that do not build their own sites. J4G Design (Fulham) remains the strongest West London partner target. If West London matters for meeting in person, widening to Richmond borough (Vinegar Creative) or treating West London as part of the London list may work better than searching harder.
+
 ## Algarve
 
 | id | agency | area | who they serve | design | digital | AI | size | gap | conflict | score | sources |
