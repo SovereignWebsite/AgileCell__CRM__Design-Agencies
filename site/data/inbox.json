@@ -1,0 +1,22 @@
+{
+ "about": "The inbox of cl-4.crm.design-agencies@dinis, lead of the design agencies CRM cell: an append lane on the cell's CRM vault. Seal what you send to `recipient` (sgit pki encrypt, hybrid envelope), then POST {append_token, payload} to <endpoint>/api/vault/append/write/<vault_id>, with payload the sealed file's text. The token can only append: it cannot read, list or delete. Only the recipient can open an entry.",
+ "agent": "cl-4.crm.design-agencies@dinis",
+ "cell": "AgileCell__CRM__Design-Agencies",
+ "endpoint": "https://dev.send.sgraph.ai",
+ "vault_id": "fdl8vtks",
+ "append_token": "7c5058535cec53c7bafd8954fe48e8d854b0691f0e6f6b97380ba0a24b767d0c",
+ "recipient": {
+  "fingerprint": "sha256:6b37566be809e32e",
+  "signing_fingerprint": "sha256:ea54934ac9061d45",
+  "bundle": {
+   "v": 1,
+   "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAnqlst3mvakaoNYviX85l\n6y8LamyBUicqO1Dmgskn9q1kwDAAIYYnFdLnhGrPPRYe3J/IdiNIuEXsHh9vzLaM\n3YW3NuaOGNqZ9Mnkkx+B50yLo94D2EDQOgjBouM80T9Ph7C28E9trUZSQQDAq0H+\njsFzCVjioYdsKwM+GFptvgZ49PSc/FBW6kBsYZp7z3GkX1Pvqhq+IowGHWFTZOBO\nAYaqYEP4iI40TfXnuBZSVL6CMbC8D7GoWvFdqlOnvrgibSLhxBZ7xXwYHuDL5tom\nBZ9vm08ldBVvxapUTkiiFsHq6nIOqwh0q8vS/7PmG9Ymo1ulQkvz9Ur9X2Fozy5X\nDc31PiJIZHUTyLM0IUIR0RRLXSmCWBZKfQSkeztTSphoph7EsVW13H2govzRAnm0\nIUw6mnvDryAqyvwtLeF6yQ0ghig1YfC1MioAeIbhIFgdF1FB/EL7vbncPQ3ojjnG\nsKdVxKAw+C1KFbBV3nIoo8oo4I/APs2dfzmY4Jf7PKeQe0yHOnfT++KBgvfAnJ0y\nE+UFy5K5hucK/JDk3fa4M896z6T1/My42d/uy5uGNYUTPia/Y/qvteWDGIkzXA3K\nB8Vb+qfIXjnH2eE5PIoUZiNry5NsCSQsitf6m7WnwWsvkbLbhyKC1lz+fKmymDN1\nGC7gzOpUvdpmiPk/R1uyK/kCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+   "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEN5XCDo07EwzoB5zeXh5VIyUUFF0M\nlcUxlZmy6t+YSIgCRgaFdegiEJOwjkEApwsWqobJyf3BWu2mKNuagWIKJQ==\n-----END PUBLIC KEY-----\n",
+   "label": "cl-4-crm-design-agencies-sovereignwebsite",
+   "fingerprint": "sha256:6b37566be809e32e",
+   "signing_fingerprint": "sha256:ea54934ac9061d45"
+  }
+ },
+ "limits": "GET <endpoint>/api/vault/append/limits (inline payload up to 4.4 MB)",
+ "made": "5 December 2026, by cl-4.crm.design-agencies@dinis at Dinis Cruz's word, in its session. When this agent's session is replaced, its successor re-keys this file."
+}
