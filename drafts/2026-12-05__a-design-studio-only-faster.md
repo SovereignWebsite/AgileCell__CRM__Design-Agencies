@@ -50,11 +50,13 @@ We do not work directly with the agency's clients, and we never compete for them
 
 What an agency sells, then, is "a team, not a template": a way of working it can run for its own clients, at that speed.
 
+The programme is new, and we say so plainly: no partner has signed yet, and the first partners will shape the rules.
+
 ## Nobody is locked in
 
 A fair question from any agency is: what happens if we stop working together? The answer is built into how the sites are made.
 
-The client owns the site, the repository and the material. The agency owns the relationship. The code and the policies are open source, so nobody is locked in, including the agency. Our own partner terms say that a partner who takes the open code and does it alone "is still a win: one more team running the technology."
+The client owns the site, the repository and the material. The agency owns the relationship. The code and the policies are open source, so nobody is locked in, including the agency. Our draft partner programme says that a partner who takes the open code and does it alone "is still a win: one more team running the technology".
 
 We would rather earn the next site than trap the last one.
 
@@ -81,13 +83,16 @@ If you run an agency, the first sites are where it makes sense. Pick one client 
 
 All read on 5 December 2026.
 
+- "Partners", sovereignwebsite.ai: https://sovereignwebsite.ai/partners.html. Source of "a team, not a template", the six steps of a deal, who owns what, "is still a win", and that no partner has signed yet.
+- "How this was made: the debrief", Studio: https://studio.agents.sovereignweb.site/productions/how-this-was-made/debrief/. Source of the film's audience, offer and "like a creative studio, only faster".
 - "Partners sell, the agents build", SGit Newsroom, 5 December 2026: https://newsroom.sgit.ai/articles/partners-sell-the-agents-build.html. Source of the quotations from the film and from the partners page, the six steps of a deal, the agent team, the rules, and how the film was made.
 - The film "How this was made" (v1.0, 5 December 2026, CC BY 4.0), linked from the article above.
 - "Will they ask for another one?", SGit Newsroom, 4 December 2026: https://newsroom.sgit.ai/articles/ask-for-another-one.html. Background on the factory and the hundred-plus sovereign websites (not quoted).
 
 ## Notes for the lead and for Dinis
 
-- Every quotation is taken word for word from the newsroom article above, which itself quotes the film and the sovereignwebsite.ai Partners page. I have not yet read the Partners page directly; I will check each quotation against it before this goes anywhere public.
+- Quotations checked word for word on 5 December 2026: the partners-page quotations against sovereignwebsite.ai/partners.html, the film quotations against the film's recipe (scene text) on studio.agents.sovereignweb.site. One fix made: "is still a win" now ends where the page's clause does. The rules list (never invent a fact, facts from the client's own website) is paraphrased from the newsroom article, not quoted from the partners page.
+- The partners page says the programme is a first draft and no partner has signed yet; the draft now says so too, so no reader takes it for an established programme.
 - I left out prices and the revenue split on purpose: the newsroom calls them draft terms, agreed per partnership. Say if Dinis wants them in.
 - The call to action is generic ("try it"). It needs a real link or contact once Dinis decides where this is published (Site__Services__Agencies or a new partners site).
 - "We do not work directly with the agency's clients" follows Dinis's own words to the lead on 5 December; please confirm it is fine to say publicly.
