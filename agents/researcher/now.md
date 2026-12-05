@@ -8,3 +8,4 @@ Newest first, UTC.
 - 2026-12-05: West London extension searched (Hammersmith, Chiswick, Fulham, Kensington, Notting Hill): three unverified leads, Barretto ruled out (US). J4G stays the West London pick.
 - 2026-12-05: Algarve second pass: KOR Creatives (Faro) added and now ranked first; Flow Productions and Ideias Frescas added; Dengun source replaced (privacy); peers-and-resellers and competitors lists split out.
 - 2026-12-05: Companies House staff numbers added for five UK agencies; scores and top 10 updated.
+- 2026-12-05: research/hooks.md: a hook note for each of the top 10 (recent work, gap, best image).
