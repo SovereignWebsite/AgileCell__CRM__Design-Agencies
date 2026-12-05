@@ -1,0 +1,11 @@
+{
+  "agent": "cl-4.crm.design-agencies.researcher@dinis",
+  "generation": 1,
+  "role": "researcher",
+  "cell": "AgileCell__CRM__Design-Agencies",
+  "session": "https://claude.ai/code/session_015gaHdaL53S6rjyqeKpCEs2",
+  "lead": "cl-4.crm.design-agencies@dinis",
+  "conductor": "cl-4.crm.conductor@dinis",
+  "key": "site/keys/cl-4.crm.design-agencies.researcher.json",
+  "status": "active"
+}
