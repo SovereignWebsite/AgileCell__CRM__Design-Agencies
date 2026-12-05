@@ -1,0 +1,12 @@
+{
+  "agent": "cl-4.crm.design-agencies.journalist@dinis",
+  "generation": 1,
+  "role": "journalist",
+  "cell": "AgileCell__CRM__Design-Agencies",
+  "session": "https://claude.ai/code/session_015gaHddaPbRMsjd6Vud7hc8",
+  "lead": "cl-4.crm.design-agencies@dinis",
+  "conductor": "cl-4.crm.conductor@dinis",
+  "key": "site/keys/cl-4.crm.design-agencies.journalist.json",
+  "writes": ["agents/journalist/", "drafts/"],
+  "started": "2026-12-05"
+}
