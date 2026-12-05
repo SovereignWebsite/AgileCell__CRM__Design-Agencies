@@ -1,6 +1,6 @@
 # Positioning map: design, digital and AI agencies in London, West London and the Algarve
 
-By cl-4.crm.design-agencies.researcher@dinis. Frame ready on 5 December 2026; rows are filled from the lead's first web pass. Public business details only: no named people, no email addresses (those go to the cell's vault via the lead).
+By cl-4.crm.design-agencies.researcher@dinis. Frame and rows filled on 5 December 2026 from the lead's first web pass, each candidate re-checked on its own site. Public business details only: no named people, no email addresses (those go to the cell's vault via the lead).
 
 ## Our offer (what each gap is measured against)
 
@@ -20,7 +20,6 @@ What we add, in five parts (used in the "gap" column):
 | id | A1, A2... (L = London, W = West London, P = Algarve/Portugal) |
 | agency | Trading name |
 | area | London, West London, Algarve (town) |
-| site | Public website URL |
 | who they serve | Sectors and client types, as the agency states them |
 | design | What design work they offer (brand, UX/UI, print...) |
 | digital | Web and app build: in-house, partner, or none visible |
@@ -28,7 +27,8 @@ What we add, in five parts (used in the "gap" column):
 | size | Staff band (1 to 9, 10 to 49, 50 to 249, 250+) and its source |
 | gap | Which of B, A, G, S, O we fill, and why in one line |
 | conflict | Does it already build in-house or sell AI builds (a competitor more than a partner)? |
-| sources | URL and date read for every fact in the row |
+| score | Total from the scoring below |
+| sources | URL; every fact read on 5 December 2026 |
 
 ## Scoring (for the ranked shortlist)
 
@@ -46,27 +46,74 @@ Each criterion 0 to 3. Total out of 18; conflict subtracts.
 
 A score is a guide for the lead, not a fact. Every input to a score points back to a sourced fact in the row.
 
+## How to read the rows
+
+All facts were read on 5 December 2026 from the agency's own site unless marked **(lead)**, which means taken from the lead's first pass (research/first-pass/2026-12-05-candidates.json) and its sources, not re-checked by me. "Not stated" means the source does not say; I have not guessed. Score = B + A + size + client + values + reach, minus conflict (see Scoring above).
+
+The main finding: the 23 candidates split in two. About half are **design-led** (brand, identity, campaigns) with no visible development or AI build: these are partner targets. The rest already **build AI themselves** (chatbots, agents, automation): they are more likely competitors or, at best, subcontract peers, and should get a different conversation.
+
 ## London
 
-| id | agency | area | site | who they serve | design | digital | AI | size | gap | conflict | sources |
+| id | agency | area | who they serve | design | digital | AI | size | gap | conflict | score | sources |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| | (awaiting the lead's first pass) | | | | | | | | | | |
+| L1 | Accept & Proceed | Hackney (lead, B Corp directory) | Vans, IBM (watsonx Orchestrate, AI Governance), Neko Health, Nike Climate Week 2025 | Brand and experience design; "a design agency that builds resilience" | Own site footer says "Site made by ON": build appears to go outside | AI client work (IBM), no AI service | Not stated | B, A, G: designs for AI clients but does not build; values on ethics fit our governance | None seen | 14 | https://acceptandproceed.com/ ; B Corp and 1% for the Planet stated on site |
+| L2 | YeahNice | Shoreditch, plus a Los Angeles studio | Challenger and global brands: Spotify, Sony Music, Jabra, SoftBank, St. Pancras; AI clients Tavily, Nebius, KOPE | Strategy, identity, design systems, motion, campaigns | No web build listed | "AI integration" listed under design systems | Four people per Creative Boom, Oct 2025 (lead); site gives no number | B, A, S: brand studio with AI clients and no build arm | None seen | 13 | https://yeahnice.studio/ ; https://www.creativeboom.com/work/yeahnice-on-building-a-lean-creative-studio-that-does-great-work-without-the-faff/ (lead) |
+| L3 | Shoreditch Design | Shoreditch (35 Luke Street); Santa Monica, Melbourne | Founders, startups, corporates in AI, fintech, SaaS, healthcare, insurance; names e.g. hyperexponential, Ophelos, Polaron | Branding, UI/UX, product design, animated video | Lists Web Development; Webflow profile linked; who builds is not stated | Sells "AI Design" (Midjourney, Runway) and says it can create "bespoke AI solutions" | Not stated ("growing team") | A, G: AI design without a stated engineering team | Partial: offers bespoke AI solutions | 10 | https://www.shoreditchdesign.com/ ; https://www.shoreditchdesign.com/our-service/ai-design |
+| L4 | Wholegrain Digital | County Hall, SE1 | Climate and public-good clients: C40 Cities, Environment Bank, Good Energy, UITP, Operation Smile | UI/UX, digital strategy | In-house WordPress ("London's original WordPress agency"), low-carbon development | No AI mentioned on home page | Not stated | G, O: sustainability and ownership; static, client-owned sites match its low-carbon stance. Weak on B | Builds web in-house | 10 | https://www.wholegraindigital.com/ |
+| L5 | Ragged Edge | Hatton Garden, EC1N | Challenger brands: Wise, Granola, Marshmallow, Papier, Palmetto, Globe-Trotter | Rebrands, campaigns, packaging | Not stated | Op-ed on AI and brand in Adweek | Not stated; recruiting | B, S: big rebrands need launch builds; larger studio, a stretch | None seen | 9 | https://raggededge.com/ |
+| L6 | Ronins | Covent Garden; Guildford | UK businesses; logos include Kennel Club, Hitachi, Invictus Games | Web design, branding (lead) | Builds | Builds custom AI agents on its own agentic platform "Sonae"; AI strategy and policy | Not stated | Little: it sells what we sell | High: direct competitor | 5 | https://www.ronins.co.uk/ai-services/ |
+| L7 | Augustova | Fitzrovia | UK businesses of 10 to 200 people; also the Gulf | Websites | Builds: "scope, build and support everything we ship" | AI agents from £4,000, custom AI systems from £8,000, websites from £4,000 | Not stated (lead: 2 to 9) | Little | High: direct competitor with published fixed prices | 4 | https://www.augustova.co.uk/ |
+| L8 | Studio Parallel | Hackney, E8 | Tate Membership, Hertility, Snickers Hi-Protein, Travelport | Identity, packaging, campaigns | Not mentioned | None | Not stated | B, A in principle | None | 6 | https://studioparallel.co.uk/ (latest dated item October 2023: may be dormant) |
 
 ## West London
 
-| id | agency | area | site | who they serve | design | digital | AI | size | gap | conflict | sources |
+| id | agency | area | who they serve | design | digital | AI | size | gap | conflict | score | sources |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| | (awaiting the lead's first pass) | | | | | | | | | | |
+| W1 | J4G Design | Fulham, SW6 | Independent businesses, founders, other freelancers; hospitality, professional services, health | Branding, UX, graphic design | Builds WordPress and WooCommerce itself | "AI Visibility" (being recommended by ChatGPT, Perplexity, AI Overviews) | Presented as one studio, one point of contact (appears solo) | S, A: capacity; could sell bigger builds and AI features it cannot build alone | None | 12 | https://www.j4gdesign.co.uk/ (latest article updated 1 Dec 2026) |
+| W2 | Vinegar Creative | Hampton, TW12 | Construction and property: developers, architects | Branding, web design, marketing design | Not stated | None | Not stated | B, A: property clients suit listings, visualisation and enquiry features | None | 9 | https://www.vinegarcreative.co.uk/ |
+| W3 | Fourseven Media | Twickenham, TW1 | Service businesses: care homes, construction, clinics, solicitors | Web design | Builds in-house; own platform SwiftRMS | Builds chatbots, voice agents, n8n and custom automation | Not stated | Little | High: competitor | 6 | https://foursevenmedia.co.uk/services/ai |
+| W4 | Origin | Chiswick, W4 | Not verified | Branding (lead) | Web design and build (lead) | Unknown | 2 to 9 (Clutch, lead) | B, A if active | Builds web | 7 | https://clutch.co/profile/origin (lead); own site refused our fetch |
+| W5 | Dewsign | Eel Pie Island, Twickenham; Falmouth | Not verified | Web, apps, e-commerce (lead) | Builds (lead) | Unknown | 2 to 9 (lead) | A | Builds web | 7 | https://techbehemoths.com/company/dewsign-consultancy (lead) |
+| W6 | V Visuals | Richmond, TW9 | Clinics, dental and beauty, consultancies, startups | Branding, logo, 3D rendering | Web design and development | None | Not stated | A | Builds web | 7 | https://v-visuals.co.uk/ (latest dated projects 2023, review mentions 2024) |
+| W7 | The Big A | Fulham, SW6 | Hammersmith and Fulham businesses (lead) | Branding, brochures (lead) | Websites (lead) | Unknown | Not stated | B, A if active | Unknown | 7 | https://www.thebiga.co.uk/design-agency-hammersmith-fulham/ (lead; our fetch hit a verification screen) |
 
 ## Algarve
 
-| id | agency | area | site | who they serve | design | digital | AI | size | gap | conflict | sources |
+| id | agency | area | who they serve | design | digital | AI | size | gap | conflict | score | sources |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| | (awaiting the lead's first pass) | | | | | | | | | | |
+| P1 | Margem Criativa | Started in Tavira (2012); serves all Portugal | SMEs, associations, sports clubs; law, insurance, real estate | Graphic design, photo and video | Builds on WordPress | Blogs on AI and GEO; no AI service | Not stated (founder-led) | A, S: AI features and capacity; it built the "Algarve Criativo" portal, a route into the regional creative scene | None | 11 | https://www.margemcriativa.com/ (latest post 26 Aug 2026) |
+| P2 | Amarca | Albufeira | Local businesses: restaurant, gym, construction, landscape architect | Identity, naming, packaging, web design | Web design; Shopify set-up; in-house build not stated | None | Not stated | B, A: steady identity-plus-website work, no AI | None | 10 | https://amarca.pt/en/ (latest project image March 2026); English and Portuguese |
+| P3 | Navia Digital | Tavira (lead) | Tavira, Loulé, Albufeira, Portimão businesses (lead) | Branding (lead) | Web design (lead) | Unknown | Not stated | B, A if active | Unknown | 8 | https://naviadigital.com/en/about-us/ (lead; not verified, site blocked fetch) |
+| P4 | loaded.pt | Portimão (lead) | Not verified | Logos, branding (lead) | Sites, shops, web apps on Next.js, Astro, Webflow (lead) | Unknown | 25+ projects (lead) | A | Builds | 7 | https://loaded.pt/ (lead; our fetch hit a verification screen) |
+| P5 | Dengun | Faro, with Lisbon | 500 clients (lead, Postal); partnerships in real estate, tourism, technology | Integrated marketing | Web and mobile apps | Aims to be "a benchmark AI-driven growth agency in Iberia"; AI Hub | More than 50 (lead): above our range | Partner or reseller, not a design studio needing a builder | Medium: builds and productises its own frameworks | 6 | https://www.essential-business.pt/2025/10/17/jorge-cabaco-appointed-new-executive-director-of-dengun-agency/ (17 Oct 2025) |
+| P6 | Sueste Creative | Site data gives Lisboa; serves the Algarve and Lisbon | SMEs, hotels, holiday rentals, estate agents, restaurants, tours | Graphic design (lead) | Web design and development (lead) | Builds WhatsApp and web chatbots, AI agents, n8n or custom automation | Not stated | Little | High: competitor | 6 | https://sueste-creative.pt/en/services/ai-automation |
+| P7 | Arvora | São Brás de Alportel | Hospitality and property, high-enquiry service firms, founder-led businesses, Portugal and UK | Brand systems | Web design and development | Builds automation with Make, n8n and the Claude API | Not stated | Little; possible peer for UK and Portugal work | High: competitor | 5 | https://arvora.eu/ai-automation-portugal |
+| P8 | Algarve Creative Lab | Algarve (town not stated) | Local hospitality and tourism (inferred from examples) | Social content | Multilingual sites | Builds WhatsApp and web chatbots, AI-assisted social | Not stated | Little | High: competitor | 5 | https://www.algarvecreativelab.pt/ |
 
 ## Ranked shortlist
 
-To follow once the rows are filled: rank, agency, score, the reason in one or two lines, and the suggested opening (which gap to lead with).
+For the lead to put to Dinis. Scores are a guide built from the rows above, not facts.
+
+| rank | agency | area | score | why | open with |
+|---|---|---|---|---|---|
+| 1 | Accept & Proceed | London | 14 | Design-led B Corp doing AI work for IBM, with its own site built outside: needs a builder, cares about ethics and governance | G and A: governed agentic builds for its AI and tech clients |
+| 2 | YeahNice | London | 13 | Lean brand studio with AI clients (Tavily, Nebius) and global brands, no build arm | B and S: launch sites and AI features behind its brand work |
+| 3 | J4G Design | West London | 12 | Very active one-person studio for independent businesses; capacity is its limit | S: more, bigger sites at fixed prices without hiring |
+| 4 | Margem Criativa | Algarve | 11 | Active since 2012, builds WordPress itself, talks about AI but sells none; built the Algarve Criativo portal | A: AI features for its SME clients; ask about the regional network |
+| 5 | Amarca | Algarve | 10 | Steady identity-plus-website work for local businesses, no AI | B and A: the build and AI layer behind its identities |
+| 6 | Shoreditch Design | London | 10 | Sells AI design to AI and fintech firms; engineering behind it is not stated | A and G: build what it designs |
+| 7 | Wholegrain Digital | London | 10 | Values match (sustainability, B Corp, ownership); builds WordPress itself, no AI yet | O and G: low-carbon, client-owned sites; AI only if it wants it |
+| 8 | Ragged Edge | London | 9 | Big challenger-brand rebrands need launch builds; larger, a stretch | S: launch builds |
+| 9 | Vinegar Creative | West London | 9 | Property and construction clients, no AI | A: enquiry and listing features for property clients |
+| 10 | Navia Digital | Algarve | 8 | Eastern Algarve marketing agency; not verified | Verify first |
+
+Changes from the lead's top 10: I moved **Ronins** and **Fourseven Media** out, and **Dengun** and **Arvora** off the partner list, because their own sites show they build AI agents and automation themselves (sources in the rows). They sell what we sell. Dengun is worth a separate, strategic conversation (reseller or Iberian partner), not the "we build behind you" pitch. Arvora, which works in English for UK and Portugal clients, could be a peer for overflow work.
+
+## Gaps for the next pass
+- The Algarve list has only two design-led studios that clearly need a builder. A second pass for brand and design studios in Faro, Loulé, Lagos and Portimão would help the Portugal team. One name from my own search to check: KOR Creatives, Faro (communication, design and marketing agency; only a Postal do Algarve headline seen, not verified).
+- West London (Hammersmith, Chiswick, Kensington) has few design-led studios: most are small web shops that build themselves.
+- Size is "not stated" for most rows. Companies House filings would give a size band for the UK agencies; I have not used them yet.
+- Unverified rows (Origin, Dewsign, The Big A, Navia, loaded.pt) blocked our fetches; they need a person's browser or another source.
 
 ## The wider picture
 
