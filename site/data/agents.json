@@ -8,6 +8,11 @@
    "name": "cl-4.crm.design-agencies.researcher@dinis",
    "role": "researcher: positioning map and ranked shortlist of design and AI agencies",
    "session": "https://claude.ai/code/session_015gaHdaL53S6rjyqeKpCEs2"
+  },
+  {
+   "name": "cl-4.crm.design-agencies.journalist@dinis",
+   "role": "journalist: articles for the agencies site, drafted in drafts/ until Dinis approves",
+   "session": "https://claude.ai/code/session_015gaHddaPbRMsjd6Vud7hc8"
   }
  ]
 }
