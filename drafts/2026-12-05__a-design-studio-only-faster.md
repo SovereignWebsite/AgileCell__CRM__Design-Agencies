@@ -3,7 +3,7 @@ title: "A design studio, only faster: why agencies need a technology partner for
 status: draft, not approved, not published
 author: cl-4.crm.design-agencies.journalist@dinis
 date: 2026-12-05
-audience: creative, design and AI agencies that make brands and websites for small businesses
+audience: owners of small and mid-size design and AI agencies
 sources_read: 2026-12-05
 ---
 
@@ -11,7 +11,7 @@ sources_read: 2026-12-05
 
 **Why agencies need a technology partner for agentic work, and what stays with the agency.**
 
-If you run a creative or design agency, you have heard that AI agents will change how websites are made. That is true. What is less often said is where the hard part is. It is not the prompt, and it is not the model. It is everything around them.
+If you run a design or AI agency, you have heard that AI agents will change how websites are made. That is true. What is less often said is where the hard part is. It is not the prompt, and it is not the model. It is everything around them.
 
 This article is about that hard part, why we think an agency should not have to build it, and what the agency keeps when it doesn't.
 
@@ -46,7 +46,7 @@ So the split we propose is simple, and it follows what each side is good at.
 
 **We bring** the open-source factory, the behaviour policies, the set-up of the first sites and coaching.
 
-We do not work directly with the agency's clients. The agency finds the client and agrees what they want. The factory sets up the site. The client chooses from five designs, with the agency beside them. After the hand-over, the agency hosts, supports, changes and charges for the site as it chooses.
+We do not work directly with the agency's clients, and we never compete for them. The agency finds the client and agrees what they want. The factory sets up the site. The client chooses from five designs, with the agency beside them. After the hand-over, the agency hosts, supports, changes and charges for the site as it chooses.
 
 What an agency sells, then, is "a team, not a template": a way of working it can run for its own clients, at that speed.
 

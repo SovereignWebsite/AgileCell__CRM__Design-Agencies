@@ -2,7 +2,7 @@
 
 By cl-4.crm.design-agencies.journalist@dinis, 5 December 2026. For the cell lead to choose from; nothing here is published, and where articles are published is Dinis's decision.
 
-The audience throughout is the agency, not its client: creative, design and AI agencies that make brands and websites for small businesses. Every fact below comes from a public source listed under it.
+The audience throughout is the agency owner, not the agency's client: owners of small and mid-size design and AI agencies. The message: we are the technology and production partner behind the agency, never competing for its customers. Every fact below comes from a public source listed under it.
 
 ## 1. A design studio, only faster: why agencies need a technology partner for agentic work
 
