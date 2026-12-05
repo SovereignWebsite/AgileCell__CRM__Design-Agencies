@@ -1,0 +1,387 @@
+{
+  "generated_at": "2026-12-05T19:04:32+00:00",
+  "method": "Web search (standard and extended) plus direct fetches of agency sites, Creative Boom, B Corp directory, Clutch, AIAgencies.eu and Portuguese press (Postal, Essential Business), 5 December 2026. Positioning read from newsroom.sgit.ai ('Partners sell, the agents build'). Only public business facts recorded; no individuals' names or contact details. Recent-activity dates taken from dated posts where available, otherwise marked as inferred or unknown. Several sites blocked automated fetches (dengun.com, origin.uk.com, dewsign.co.uk, naviadigital.com); those entries rely on directories and press. Finding: West London has few independent design studios with a clear AI or production need; most are small, local, SEO-led web shops, and four of the seven (Fourseven, Vinegar, Dewsign, V Visuals) are in Richmond borough (Twickenham, Hampton, Richmond) rather than Hammersmith or Kensington. Reactive Graphics, often listed as Chiswick, now gives a Soho address, so it was left out.",
+  "areas": {
+    "london": [
+      {
+        "name": "Shoreditch Design",
+        "website": "https://www.shoreditchdesign.com/",
+        "area": "Shoreditch, East London (35 Luke Street); also Santa Monica and Melbourne studios",
+        "what_they_do": "Digital product, UI/UX, branding, websites, animated video and a named AI Design service for AI, fintech, SaaS and other clients.",
+        "approx_size": "unknown (site says 'growing team'; directories describe a small founder-led team)",
+        "recent_activity": "Site maintained in 2026 with a current case study list and an AI design service page; article on AI in creative work.",
+        "recent_activity_url": "https://www.shoreditchdesign.com/our-service/ai-design",
+        "why_fit": "Already sells AI design, web and animated video, so extra AI build and video capacity slots straight into what it sells.",
+        "sources": [
+          "https://www.shoreditchdesign.com/",
+          "https://clutch.co/profile/shoreditch-design",
+          "https://www.designrush.com/agency/profile/shoreditch-design"
+        ]
+      },
+      {
+        "name": "YeahNice",
+        "website": "https://yeahnice.studio/",
+        "area": "Shoreditch, East London (66 Clifton Street per directory listing)",
+        "what_they_do": "Brand design studio for challenger brands: strategy, naming, identity, campaigns, design systems and motion.",
+        "approx_size": "Four people per Creative Boom (Oct 2025); one directory says 11 to 50, so treat as small",
+        "recent_activity": "Creative Boom profile of the studio published 8 October 2025.",
+        "recent_activity_url": "https://www.creativeboom.com/work/yeahnice-on-building-a-lean-creative-studio-that-does-great-work-without-the-faff/",
+        "why_fit": "Deliberately lean brand studio with tech clients; likely to need a build and production partner for websites, apps and video.",
+        "sources": [
+          "https://www.creativeboom.com/work/yeahnice-on-building-a-lean-creative-studio-that-does-great-work-without-the-faff/",
+          "https://www.sortlist.co.uk/agency/yeahnice-ltd",
+          "https://www.designrush.com/agency/profile/yeahnice"
+        ],
+        "notes": "Own site not fetched; website URL taken from directory references."
+      },
+      {
+        "name": "Accept & Proceed",
+        "website": "https://acceptandproceed.com/",
+        "area": "London Borough of Hackney (per B Corp directory)",
+        "what_they_do": "Independent design and creative studio and certified B Corp; brand, campaign and experience work for sport, tech and culture clients.",
+        "approx_size": "unknown",
+        "recent_activity": "Nike Climate Week 2025 project listed on site; IBM watsonx and AI governance work also shown (undated).",
+        "recent_activity_url": "https://acceptandproceed.com/work/nike-climate-week-2025",
+        "why_fit": "Does AI-adjacent brand work for tech clients but is design-led, so could use extra AI and production capacity.",
+        "sources": [
+          "https://acceptandproceed.com/",
+          "https://www.bcorporation.net/find-a-b-corp/company/accept-and-proceed"
+        ]
+      },
+      {
+        "name": "Ragged Edge",
+        "website": "https://raggededge.com/",
+        "area": "Hatton Garden, central London (The Bindery, EC1N)",
+        "what_they_do": "Brand company and B Corp known for rebrands of tech, fintech and challenger brands.",
+        "approx_size": "unknown",
+        "recent_activity": "Site footer 2026; 'Optimizely first look' launch news and open London studio roles.",
+        "recent_activity_url": "https://raggededge.com/happenings/optimizely-launch",
+        "why_fit": "Leads big rebrands that need web, motion and launch production; at the upper end of the size range, so a stretch target.",
+        "sources": [
+          "https://raggededge.com/",
+          "https://raggededge.com/join"
+        ]
+      },
+      {
+        "name": "Wholegrain Digital",
+        "website": "https://www.wholegraindigital.com/",
+        "area": "County Hall, SE1 (Sustainable Ventures), central London",
+        "what_they_do": "B Corp web agency: digital sustainability, UI/UX, low-carbon WordPress development and performance.",
+        "approx_size": "unknown",
+        "recent_activity": "Blog posts dated 10, 24 and 29 November 2026.",
+        "recent_activity_url": "https://www.wholegraindigital.com/blog/giving-1-for-humanity/",
+        "why_fit": "Active WordPress studio with no AI offer shown; a possible fit for AI capability, though its low-carbon stance may make it cautious about AI.",
+        "sources": [
+          "https://www.wholegraindigital.com/",
+          "https://www.wholegraindigital.com/b-corps-web-design-agency/"
+        ]
+      },
+      {
+        "name": "Ronins",
+        "website": "https://www.ronins.co.uk/",
+        "area": "Covent Garden, central London (Tavistock Street, WC2E); also Guildford",
+        "what_they_do": "AI consultancy (strategy, policy, adoption, agents) plus web design, development, SEO and branding.",
+        "approx_size": "unknown (one directory says 2 to 9; another source disagrees)",
+        "recent_activity": "Site current in 2026 with image uploads dated November 2026 and a wide AI services range.",
+        "recent_activity_url": "https://www.ronins.co.uk/ai-services/",
+        "why_fit": "Sells AI adoption to SMEs and needs delivery muscle for websites, apps and content behind its consulting.",
+        "sources": [
+          "https://www.ronins.co.uk/",
+          "https://www.aiagencies.eu/services/generative-ai/london"
+        ]
+      },
+      {
+        "name": "Augustova",
+        "website": "https://www.augustova.co.uk/",
+        "area": "Fitzrovia, central London (registered office Tottenham Court Road, W1T)",
+        "what_they_do": "AI consultancy and software studio: AI agents, automation, custom software, apps and websites for UK SMEs.",
+        "approx_size": "2 to 9 per directory listing; founded 2026",
+        "recent_activity": "UK AI Price Index on its site updated 4 December 2026; listed on AIAgencies.eu 14 November 2026.",
+        "recent_activity_url": "https://www.augustova.co.uk/",
+        "why_fit": "Very new, small AI studio with a fixed-price offer; could resell or white-label production, though it may also see us as a competitor.",
+        "sources": [
+          "https://www.augustova.co.uk/",
+          "https://www.aiagencies.eu/agency/augustova"
+        ]
+      },
+      {
+        "name": "Studio Parallel",
+        "website": "https://studioparallel.co.uk/",
+        "area": "Hackney, East London (Mare Street Studios, E8)",
+        "what_they_do": "Independent branding and design agency (clients include Tate Membership, Hertility, Snickers).",
+        "approx_size": "unknown",
+        "recent_activity": "No dated item after October 2023 found on site; recent activity unknown.",
+        "recent_activity_url": "https://studioparallel.co.uk/",
+        "why_fit": "Brand-led studio without a stated digital build or AI offer; a partner could add both, but check it is still active first.",
+        "sources": [
+          "https://studioparallel.co.uk/",
+          "https://fabric.so/best/branding-agencies-london"
+        ]
+      }
+    ],
+    "west-london": [
+      {
+        "name": "J4G Design",
+        "website": "https://www.j4gdesign.co.uk/",
+        "area": "Fulham, SW6",
+        "what_they_do": "One-studio digital design practice: websites, branding, UX, SEO, Google Ads and AI visibility for small businesses.",
+        "approx_size": "unknown (presented as one founder-led studio)",
+        "recent_activity": "Blog posts dated 17 and 24 November and 1 December 2026.",
+        "recent_activity_url": "https://www.j4gdesign.co.uk/lead-generation-website-my-recipe-for-one-that-ranks-gets-recommended-by-ai-and-brings-in-enquiries/",
+        "why_fit": "Very active, client-facing and capacity-limited; extra build, app and video production would let it sell more.",
+        "sources": [
+          "https://www.j4gdesign.co.uk/",
+          "https://www.j4gdesign.co.uk/location/hammersmith/",
+          "https://www.j4gdesign.co.uk/location/chiswick/"
+        ]
+      },
+      {
+        "name": "Fourseven Media",
+        "website": "https://foursevenmedia.co.uk/",
+        "area": "Twickenham, TW1 (London Borough of Richmond upon Thames)",
+        "what_they_do": "Senior-led web design and SEO studio with AI and automation (voice agents, chatbots) and Shopify work.",
+        "approx_size": "unknown (claims 200+ sites shipped)",
+        "recent_activity": "Site current in 2026 with a new AI and automation service; individual items undated.",
+        "recent_activity_url": "https://foursevenmedia.co.uk/services/ai",
+        "why_fit": "Already sells AI to SMEs and uses AI in builds, so a natural reseller of extra AI app and video production.",
+        "sources": [
+          "https://foursevenmedia.co.uk/"
+        ]
+      },
+      {
+        "name": "Origin",
+        "website": "https://origin.uk.com/",
+        "area": "Chiswick, W4 (Turnham Green Terrace Mews)",
+        "what_they_do": "Long-standing web design and build agency also offering branding, SEO and social.",
+        "approx_size": "2 to 9 (Clutch, GoodFirms)",
+        "recent_activity": "unknown (own site returned 403 to our fetch; no dated item confirmed)",
+        "recent_activity_url": "https://clutch.co/profile/origin",
+        "why_fit": "Small established Chiswick shop with a client base; likely to value added AI capability. Confirm it is active.",
+        "sources": [
+          "https://clutch.co/profile/origin",
+          "https://www.designrush.com/agency/profile/origin-digital-ltd",
+          "https://www.goodfirms.co/company/origin-digital-ltd"
+        ]
+      },
+      {
+        "name": "Vinegar Creative",
+        "website": "https://www.vinegarcreative.co.uk/",
+        "area": "Hampton, TW12 (Richmond borough); serves Richmond, Twickenham, Teddington",
+        "what_they_do": "Brand, design and digital agency with a focus on property and construction clients.",
+        "approx_size": "unknown",
+        "recent_activity": "Image uploads dated February 2025 and a local networking event listed; no dated news found.",
+        "recent_activity_url": "https://www.vinegarcreative.co.uk/branding-and-web-richmond",
+        "why_fit": "Brand-led local agency for property clients, where AI visualisation and video could be an easy upsell.",
+        "sources": [
+          "https://www.vinegarcreative.co.uk/",
+          "https://www.vinegarcreative.co.uk/branding-and-web-twickenham"
+        ]
+      },
+      {
+        "name": "Dewsign",
+        "website": "https://www.dewsign.co.uk/",
+        "area": "Eel Pie Island, Twickenham (Richmond borough); also Falmouth, Cornwall",
+        "what_they_do": "Full-service digital design consultancy (web, apps, e-commerce, SEO), growing since 1999.",
+        "approx_size": "2 to 9 per TechBehemoths directory",
+        "recent_activity": "unknown (own site blocked our fetch with a verification screen)",
+        "recent_activity_url": "https://www.falmouth.co.uk/shopsandbusinesses/dewsign",
+        "why_fit": "Small long-running digital consultancy that could add AI and video production without hiring.",
+        "sources": [
+          "https://www.falmouth.co.uk/shopsandbusinesses/dewsign",
+          "https://techbehemoths.com/company/dewsign-consultancy"
+        ]
+      },
+      {
+        "name": "The Big A",
+        "website": "https://www.thebiga.co.uk/",
+        "area": "Fulham, SW6 (Rowallan Road)",
+        "what_they_do": "Design agency for Hammersmith and Fulham businesses: branding, brochures, websites and digital marketing.",
+        "approx_size": "unknown (co-founder as single point of contact)",
+        "recent_activity": "unknown (portfolio images on the page date from 2016 to 2017)",
+        "recent_activity_url": "https://www.thebiga.co.uk/design-agency-hammersmith-fulham/",
+        "why_fit": "Small local design agency with no AI offer; a fit only if still active.",
+        "sources": [
+          "https://www.thebiga.co.uk/design-agency-hammersmith-fulham/"
+        ]
+      },
+      {
+        "name": "V Visuals",
+        "website": "https://v-visuals.co.uk/",
+        "area": "Richmond, TW9 (Kew Road)",
+        "what_they_do": "Branding, logo, web design, digital marketing and 3D rendering for local businesses.",
+        "approx_size": "unknown",
+        "recent_activity": "Latest portfolio projects dated 2023; recent activity unknown.",
+        "recent_activity_url": "https://v-visuals.co.uk/",
+        "why_fit": "Small Richmond studio that already does 3D rendering; AI video could extend it. Confirm it is active.",
+        "sources": [
+          "https://v-visuals.co.uk/",
+          "https://v-visuals.co.uk/web-design-twickenham/"
+        ]
+      }
+    ],
+    "algarve": [
+      {
+        "name": "Dengun",
+        "website": "https://dengun.com/",
+        "area": "Faro (head office), with Lisbon office",
+        "what_they_do": "Digital agency and product studio: web and mobile apps, integrated marketing; now positioned as an AI-driven growth agency with an AI hub.",
+        "approx_size": "More than 50 employees (Postal, 2017 article updated 2024); above the target range",
+        "recent_activity": "New executive leadership announced October 2025 with a stated aim of international expansion and partnerships; 2026 job ads and an AI talk at a Faro WordPress meetup.",
+        "recent_activity_url": "https://www.essential-business.pt/2025/10/17/jorge-cabaco-appointed-new-executive-director-of-dengun-agency/",
+        "why_fit": "The Algarve's best-known digital agency, publicly seeking partnerships and AI-led products; a partner or reseller rather than a small studio.",
+        "sources": [
+          "https://postal.pt/economia/servicos-digitais-do-algarve-para-o-mundo-dengun-atinge-barreira-dos-500-clientes/",
+          "https://postal.pt/economia/nova-aposta-da-dengun-facilita-adocao-de-inteligencia-artificial-nas-empresas/",
+          "https://www.essential-business.pt/2025/10/17/jorge-cabaco-appointed-new-executive-director-of-dengun-agency/",
+          "https://itea4.org/organisation/dengun.html"
+        ],
+        "notes": "Own site returned 403 to our fetch."
+      },
+      {
+        "name": "Amarca",
+        "website": "https://amarca.pt/en/",
+        "area": "Albufeira (Torre da Mosqueira)",
+        "what_they_do": "Branding and design agency: identity, naming, packaging, web design, SEO and social.",
+        "approx_size": "unknown",
+        "recent_activity": "Steady stream of identity-plus-website projects from June 2025 to March 2026 (dates from upload paths).",
+        "recent_activity_url": "https://amarca.pt/en/projeto/andre-brito-guerreiro-visual-identity-website/",
+        "why_fit": "Active branding studio selling identity plus website to local businesses; no AI offer, so a partner could add AI and video.",
+        "sources": [
+          "https://amarca.pt/en/"
+        ]
+      },
+      {
+        "name": "Margem Criativa",
+        "website": "https://www.margemcriativa.com/",
+        "area": "Tavira area (started there in 2012)",
+        "what_they_do": "Web (WordPress), content, digital marketing, graphic design, photo and video.",
+        "approx_size": "unknown (founder-led)",
+        "recent_activity": "Blog posts in June and August 2026, including building the Algarve Criativo portal.",
+        "recent_activity_url": "https://www.margemcriativa.com/criacao-do-portal-algarve-criativo/",
+        "why_fit": "Active small studio with no AI service listed; a production and AI partner could add capacity.",
+        "sources": [
+          "https://www.margemcriativa.com/"
+        ]
+      },
+      {
+        "name": "Arvora",
+        "website": "https://arvora.eu/",
+        "area": "São Brás de Alportel (Faro district)",
+        "what_they_do": "Consultant-led agency for brand systems, web design, apps, and AI development and automation; works in English for Portugal and UK clients.",
+        "approx_size": "unknown",
+        "recent_activity": "Site footer 2026; no dated item confirmed.",
+        "recent_activity_url": "https://arvora.eu/ai-automation-portugal",
+        "why_fit": "English-language agency serving UK and Portugal clients with an AI line; good bridge between our London and Algarve work.",
+        "sources": [
+          "https://arvora.eu/branding-agency-portugal",
+          "https://arvora.eu/web-design-portugal"
+        ]
+      },
+      {
+        "name": "Sueste Creative",
+        "website": "https://sueste-creative.pt/en/",
+        "area": "Portimão per one listing (site markup gives Lisbon); serves the Algarve",
+        "what_they_do": "Web design, development, graphic design, social, Google Ads, drone and photo, and a new AI automation service.",
+        "approx_size": "unknown (claims 35 to 43 projects over 7 to 8 years)",
+        "recent_activity": "New AI automation service tagged 'New' on site; projects undated.",
+        "recent_activity_url": "https://sueste-creative.pt/en/services/ai-automation",
+        "why_fit": "Small bilingual studio just starting AI work; could use a partner for heavier AI and app builds.",
+        "sources": [
+          "https://sueste-creative.pt/en/"
+        ]
+      },
+      {
+        "name": "Algarve Creative Lab",
+        "website": "https://www.algarvecreativelab.pt/",
+        "area": "Algarve (town not stated; serves Lagos and others)",
+        "what_they_do": "Web design and AI automation: multilingual sites, WhatsApp and web bots, AI-assisted social content.",
+        "approx_size": "unknown",
+        "recent_activity": "Site footer 2026; no dated item confirmed.",
+        "recent_activity_url": "https://www.algarvecreativelab.pt/",
+        "why_fit": "Small AI-first web studio for hospitality; could resell larger builds and video production.",
+        "sources": [
+          "https://www.algarvecreativelab.pt/"
+        ]
+      },
+      {
+        "name": "loaded.pt",
+        "website": "https://loaded.pt/",
+        "area": "Portimão",
+        "what_they_do": "Web agency: sites, online shops, logos and branding, web apps, SEO; offers a free demo before payment.",
+        "approx_size": "unknown (25+ projects delivered)",
+        "recent_activity": "Site footer 2026; projects undated.",
+        "recent_activity_url": "https://loaded.pt/",
+        "why_fit": "Young, speed-focused studio on modern stacks (Next.js, Astro, Webflow); fits an AI-assisted production partner.",
+        "sources": [
+          "https://loaded.pt/"
+        ]
+      },
+      {
+        "name": "Navia Digital",
+        "website": "https://naviadigital.com/en/",
+        "area": "Tavira (shopping centre unit, per listing)",
+        "what_they_do": "Digital marketing agency with web design and branding; serves Tavira, Loulé, Albufeira and Portimão.",
+        "approx_size": "unknown",
+        "recent_activity": "unknown (site showed a verification screen to our fetch)",
+        "recent_activity_url": "https://naviadigital.com/en/about-us/",
+        "why_fit": "Eastern Algarve marketing agency that could add AI and video production; verify activity first.",
+        "sources": [
+          "https://naviadigital.com/en/about-us/"
+        ],
+        "notes": "Details from search result summary only; not verified on the site."
+      }
+    ]
+  },
+  "top10": [
+    {
+      "rank": 1,
+      "name": "Shoreditch Design",
+      "reason": "Already sells AI design, web and animated video to AI and fintech clients from East London; extra production capacity maps directly on."
+    },
+    {
+      "rank": 2,
+      "name": "Dengun",
+      "reason": "Largest Algarve digital agency, publicly pursuing AI-led products and partnerships; best Algarve partner or reseller."
+    },
+    {
+      "rank": 3,
+      "name": "YeahNice",
+      "reason": "Four-person Shoreditch brand studio for tech challengers; needs a build and video partner to deliver beyond brand."
+    },
+    {
+      "rank": 4,
+      "name": "J4G Design",
+      "reason": "Highly active Fulham studio (posts into December 2026), founder-led and capacity-limited."
+    },
+    {
+      "rank": 5,
+      "name": "Fourseven Media",
+      "reason": "Twickenham studio already selling AI automation to SMEs; natural reseller of AI apps and video."
+    },
+    {
+      "rank": 6,
+      "name": "Amarca",
+      "reason": "Albufeira branding studio with steady 2025 to 2026 identity-plus-website work and no AI offer yet."
+    },
+    {
+      "rank": 7,
+      "name": "Ronins",
+      "reason": "Covent Garden AI consultancy that also sells web and branding; needs delivery behind its AI advice."
+    },
+    {
+      "rank": 8,
+      "name": "Accept & Proceed",
+      "reason": "Hackney B Corp design studio doing AI-adjacent tech brand work (IBM) that could use AI production capacity."
+    },
+    {
+      "rank": 9,
+      "name": "Margem Criativa",
+      "reason": "Active Tavira studio (2026 posts) with web, photo and video but no AI service."
+    },
+    {
+      "rank": 10,
+      "name": "Arvora",
+      "reason": "English-language Algarve agency serving UK and Portugal clients with an AI line; bridges both markets (activity to confirm)."
+    }
+  ]
+}
