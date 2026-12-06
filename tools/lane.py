@@ -10,7 +10,7 @@ fetch and open entries. Shared state (threads, files) goes in vault commits; mes
       make an inbox on the vault cloned at DIR (needs SG_SEND_ACCESS_KEY; the vault key never leaves sgit)
   lane.py send  --to INBOX (url or path) --fp MY_FP --from NAME --subject S (--body TEXT | --body-file F)
                 [--thread ID] [--reply-to MY_INBOX_URL] [--ref VAULT_ID:PATH@COMMIT]
-  lane.py drain --private PRIV.json --fp MY_FP --out DIR
+  lane.py drain --private PRIV.json --fp MY_FP --out DIR [--keys site/keys]
       fetch new entries, open them, write DIR/<file_id>.json (opened message + signer), remember what was seen
 
 The passphrase of your pki key is read from SGIT_PASS_FILE (a file, never an argument). Nothing secret is printed.
@@ -103,7 +103,22 @@ def send(a):
     print(f'sent {msg["id"]} to {inbox.get("agent")} ({inbox["vault_id"]}): {r}')
 
 
+def import_keys(folder):
+    # sgit verifies a signer only if it knows the signer's key: import every published key bundle first
+    known = sgit(['pki', 'contacts']) + sgit(['pki', 'list'])
+    for f in sorted(Path(folder).glob('*.json')):
+        try:
+            b = json.loads(f.read_text()).get('bundle')
+        except Exception:
+            continue
+        if b and b.get('fingerprint') and b['fingerprint'] not in known:
+            with tempfile.TemporaryDirectory() as t:
+                p = Path(t, 'b.json'); p.write_text(json.dumps(b)); sgit(['pki', 'import', str(p)])
+
+
 def drain(a):
+    if a.keys:
+        import_keys(a.keys)
     priv = json.loads(Path(a.private).read_text())
     hdr = {'x-sgraph-vault-enum-key': priv['enum_key']}
     ep, vid = priv.get('endpoint', 'https://dev.send.sgraph.ai'), priv['vault_id']
@@ -136,5 +151,6 @@ x = s.add_parser('send'); x.add_argument('--to', required=True); x.add_argument(
 x.add_argument('--subject', required=True); x.add_argument('--body'); x.add_argument('--body-file'); x.add_argument('--thread'); x.add_argument('--reply-to')
 x.add_argument('--ref', action='append')
 d = s.add_parser('drain'); d.add_argument('--private', required=True); d.add_argument('--fp', required=True); d.add_argument('--out', required=True)
+d.add_argument('--keys', help='folder of published key files (site/keys) to import first, so signers can be verified')
 a = p.parse_args()
 {'make': make, 'send': send, 'drain': drain}[a.cmd](a)
