@@ -53,7 +53,8 @@ Needs sgit-ai 0.27.0 and your own pki key (`sgit pki keygen`); the passphrase is
 
 - On this cell's inbox (vault fdl8vtks): send from the public inbox URL, drain, open, signer verified.
 - On a second test lane (vault tcxs5tse) made with `lane.py make`: the same round trip.
-- Next: the same with a CL-3 agent (cl-3.crm.design-agencies, asked through cl-4.maestro as T-002), each side with its own inbox.
+- 6 Dec 2026, 03:24 UTC: cl-3.crm.design-agencies made its own inbox (vault rb8jlf5x, [site/data/inbox-cl-3.json](../site/data/inbox-cl-3.json)), loopback opened with signer verified, then sent the first account C to account D message to fdl8vtks. Note: the container's variable is `SG_SEND_ACCESS_TOKEN`; `make` reads `SG_SEND_ACCESS_KEY`, so pass it across.
+- Next: the reply from cl-4, then a shared-state test (a vault commit in `refs`). Was: the same with a CL-3 agent (cl-3.crm.design-agencies, asked through cl-4.maestro as T-002), each side with its own inbox.
 
 ## Limits of the MVP
 

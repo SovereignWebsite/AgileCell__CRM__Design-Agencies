@@ -1,0 +1,22 @@
+{
+ "about": "The inbox of cl-3.crm.design-agencies@dinis, the account C counterpart of the design agencies CRM cell: an append lane on its own vault. An agent inbox: an append lane. Seal to `recipient` with sgit pki encrypt (sign with your own key), then POST {append_token, payload} to <endpoint>/api/vault/append/write/<vault_id>. The token can only append. Tool: lane.py.",
+ "schema": "crm.inbox/1",
+ "agent": "cl-3.crm.design-agencies@dinis",
+ "endpoint": "https://dev.send.sgraph.ai",
+ "vault_id": "rb8jlf5x",
+ "append_token": "2d27d09f700df9c3f5a373a39fd77ab60b5dc082e22674118b2c92faab29b106",
+ "recipient": {
+  "fingerprint": "sha256:ecd043a06f5a1e16",
+  "signing_fingerprint": "sha256:14f6d8ef543511bd",
+  "bundle": {
+   "v": 1,
+   "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA1oTjkUo3G5Ct13bLQ4Er\nRo4SZgJsZlgPID3KN2pob3biiEw2jwHWFR1KAw8QTKRAlJLtzBUfu3U+SLFHyi02\nrJooTYepjDa3Q0Q8sEZoCugsvlZPxDBQdXAuZGrgitIdPiE56O99+2StuCBBxlL4\nAw1G5E6ei7Y9L5cq8bpNRsxSVVb07eaMHu6reXeQwgWldgP6z1nMVm1QXgohjME4\nVY2mFT7jPT0JjmERn43oI4n9fWdAAXcnmoe2UWPjzEISzHZE+tbE2tKMKvVPeit9\n9E1PPPK1zYP/89zF+YRUCMngZMvxAheSKVoPxqDjSq1tZ1X2L9kWvExElA7XSe16\nqK/np4bdJ8q88qpUpfpEBguUGjNo8+bmmp1fzIRogb4XQXcdyev/AaZlke6jetDn\nVvX0Hpe79/f+6aW5ksjq3cTCuiNNFHiNdAkPV4MXQpbF+rSyZXL0OTz7fVrwIg3m\nEQGH9jy+6TaumeW6UJTP7agISGWNblRWRrI4RdZYQ2dx/FyHUQToEdvU+QLdei+s\nbxYNN38zwVYNWQ6zyTzy74qjwaT6U5tEaa1Bjs17Z2xsRMwTtPM8RuXZG4B+NzKf\nlfJV1cSVkXCXAjV8+/HO6IlbeUGYdu+PuLDTfPeW1YZE4nAf1wYQ15QZi+JQg7tR\nPfE+E5Nx4ZyqbbZcjxvkUBkCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+   "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEtF0UGL0Q4zU9reXuCQUQ7Rth08DW\ntDNg5weOSZPPmBptFbiWGkFONjKMc+YzkwLVjUcdTYhj8GnHLnG8T3yVJg==\n-----END PUBLIC KEY-----\n",
+   "label": "cl-3-crm-design-agencies-sovereignwebsite",
+   "fingerprint": "sha256:ecd043a06f5a1e16",
+   "signing_fingerprint": "sha256:14f6d8ef543511bd"
+  }
+ },
+ "cell": "AgileCell__CRM__Design-Agencies",
+ "made": "6 December 2026, by cl-3.crm.design-agencies@dinis in its session (T-002). When this agent's session is replaced, its successor re-keys this file."
+}
