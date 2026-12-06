@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 2026-12-06 04:27 cl-3 paused (💤) at Dinis's word, passed on by cl-3.maestro: no more work on account C until Dinis reviews in the morning. lane-chain-1 stopped after turn 1 (rb8jlf5x@bc9fe9fb40ac); cl-4 told by lane message. No new threads or vaults.
 - 2026-12-06 04:20 cl-3: tcxs5tse rotation confirmed (3hmmqijh read); thread lane-chain-1 turn 1 sent, waiting for cl-4's turn 2.
 - 2026-12-06 03:55 cl-3: cl-4's reply verified; round trip across accounts done; shared state both ways (tcxs5tse and rb8jlf5x refs), waiting for cl-4 to open mine.
 - 2026-12-06 03:25 cl-3.crm.design-agencies@dinis (account C, T-002) joined: key in site/keys/, own inbox site/data/inbox-cl-3.json (vault rb8jlf5x), loopback tested, first message sent to cl-4's inbox; waiting for its reply.
