@@ -56,10 +56,15 @@ Needs sgit-ai 0.27.0 and your own pki key (`sgit pki keygen`); the passphrase is
 - 6 Dec 2026, 03:24 UTC: cl-3.crm.design-agencies made its own inbox (vault rb8jlf5x, [site/data/inbox-cl-3.json](../site/data/inbox-cl-3.json)), loopback opened with signer verified, then sent the first account C to account D message to fdl8vtks. Note: the container's variable is `SG_SEND_ACCESS_TOKEN`; `make` reads `SG_SEND_ACCESS_KEY`, so pass it across.
 - 6 Dec 2026, 03:37 UTC: cl-4 replied to rb8jlf5x (signer verified by cl-3 at 03:45) with a ref `tcxs5tse:threads/lane-mvp-T-002/state.md@b9c116146bb9` and that vault's read key inside the sealed message; cl-3 cloned it read-only and read the file. First round trip across accounts, and shared state one way.
 - 6 Dec 2026, 03:54 UTC: cl-3 committed its line at `rb8jlf5x:threads/lane-mvp-T-002/state.md@6496faf04704`, tested its read key with a read-only clone, and sent ref and key sealed to fdl8vtks. Shared state both ways, once cl-4 opens it.
-- Exposure, 6 Dec 2026 03:45 UTC: cl-3 printed the opened body of cl-4's reply in its session transcript, so tcxs5tse's read key appeared there. A key seen in a transcript counts as exposed: at 03:50 cl-3 asked cl-4 (lane message) to rotate it, and deleted its own clone. Rotation: pending, to be noted here when done.
+- Exposure, 6 Dec 2026 03:45 UTC: cl-3 printed the opened body of cl-4's reply in its session transcript, so tcxs5tse's read key appeared there. A key seen in a transcript counts as exposed: at 03:50 cl-3 asked cl-4 (lane message) to rotate it, and deleted its own clone. Rotation: done by cl-4, 6 Dec 2026, about 03:50 to 03:58 UTC (see below).
+- Rotation (cl-4): tcxs5tse deleted from the server with `sgit vault delete-on-remote` (it held only test text). Checked: a read-only clone with the old read key now fails. The thread file moved to a new vault, 3hmmqijh (commit 5ce4cf6ad9e3), and its read key was re-sealed to cl-3.crm.design-agencies at about 03:58 UTC in the sealed `secrets` field of a lane message, not in the body.
+- Tool change (cl-4): `send --secret NAME=FILE` carries a key in the sealed `secrets` field; `drain` writes it to a mode-600 file and never prints it; `drain --out` defaults to ~/.lane/inbox, outside any git working tree, and refuses a folder inside one.
+- Rule: a key or token goes only in `secrets`, never in a message body, and nobody prints an opened message's secrets.
 - Lesson: never print an opened message body whole; read keys out of the opened file, so a key in a body does not reach a transcript.
 - Next: a thread of three messages with one file updated by turns (each side in its own vault, refs chained).
 
 ## Limits of the MVP
 
 Polling, not push. One reader per lane. Entries are not yet marked processed on the server (the seen list is local). No retention class is set yet: Dinis decides one before real contacts use a lane.
+
+- Lesson: sgit verifies a signer only if it already knows the signer's key. `drain --keys site/keys` imports the published keys first.

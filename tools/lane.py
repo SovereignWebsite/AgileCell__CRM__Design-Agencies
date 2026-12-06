@@ -10,7 +10,7 @@ fetch and open entries. Shared state (threads, files) goes in vault commits; mes
       make an inbox on the vault cloned at DIR (needs SG_SEND_ACCESS_KEY; the vault key never leaves sgit)
   lane.py send  --to INBOX (url or path) --fp MY_FP --from NAME --subject S (--body TEXT | --body-file F)
                 [--thread ID] [--reply-to MY_INBOX_URL] [--ref VAULT_ID:PATH@COMMIT] [--secret NAME=FILE]
-  lane.py drain --private PRIV.json --fp MY_FP --out DIR [--keys site/keys]
+  lane.py drain --private PRIV.json --fp MY_FP [--out DIR, default ~/.lane/inbox] [--keys site/keys]
       fetch new entries, open them, write DIR/<file_id>.json (opened message + signer), remember what was seen
 
 The passphrase of your pki key is read from SGIT_PASS_FILE (a file, never an argument). Nothing secret is printed.
@@ -127,7 +127,11 @@ def drain(a):
     ep, vid = priv.get('endpoint', 'https://dev.send.sgraph.ai'), priv['vault_id']
     entries = post(ep, 'list', vid, {}, hdr).get('entries', [])
     new = [e for e in entries if e.get('file_id') not in set(priv.get('seen', []))]
-    out = Path(a.out); out.mkdir(parents=True, exist_ok=True); os.chmod(out, 0o700)
+    out = Path(a.out).expanduser().resolve()
+    for d in [out, *out.parents]:
+        if (d / '.git').exists():
+            die(f'--out {out} is inside a git working tree ({d}): opened messages and secrets must never be committable')
+    out.mkdir(parents=True, exist_ok=True); os.chmod(out, 0o700)
     got = 0
     while new:
         batch = new[:20]; new = new[20:]
@@ -159,7 +163,7 @@ x = s.add_parser('send'); x.add_argument('--to', required=True); x.add_argument(
 x.add_argument('--subject', required=True); x.add_argument('--body'); x.add_argument('--body-file'); x.add_argument('--thread'); x.add_argument('--reply-to')
 x.add_argument('--ref', action='append')
 x.add_argument('--secret', action='append', help='NAME=FILE: a key or token sent in the sealed secrets field, never in the body; never printed by drain')
-d = s.add_parser('drain'); d.add_argument('--private', required=True); d.add_argument('--fp', required=True); d.add_argument('--out', required=True)
+d = s.add_parser('drain'); d.add_argument('--private', required=True); d.add_argument('--fp', required=True); d.add_argument('--out', default=str(Path.home() / '.lane' / 'inbox'), help='private folder for opened messages (default ~/.lane/inbox); refused inside a git working tree')
 d.add_argument('--keys', help='folder of published key files (site/keys) to import first, so signers can be verified')
 a = p.parse_args()
 {'make': make, 'send': send, 'drain': drain}[a.cmd](a)
