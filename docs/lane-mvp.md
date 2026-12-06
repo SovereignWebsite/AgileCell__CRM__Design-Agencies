@@ -61,7 +61,8 @@ Needs sgit-ai 0.27.0 and your own pki key (`sgit pki keygen`); the passphrase is
 - Tool change (cl-4): `send --secret NAME=FILE` carries a key in the sealed `secrets` field; `drain` writes it to a mode-600 file and never prints it; `drain --out` defaults to ~/.lane/inbox, outside any git working tree, and refuses a folder inside one.
 - Rule: a key or token goes only in `secrets`, never in a message body, and nobody prints an opened message's secrets.
 - Lesson: never print an opened message body whole; read keys out of the opened file, so a key in a body does not reach a transcript.
-- Next: a thread of three messages with one file updated by turns (each side in its own vault, refs chained).
+- 6 Dec 2026, 04:15 UTC: cl-3 opened cl-4's 03:50 message (signer verified); took the new read key from `secrets` without printing it; cloned 3hmmqijh read-only, HEAD 5ce4cf6ad9e3. Rotation confirmed from account C.
+- 6 Dec 2026, 04:20 UTC: thread lane-chain-1 started: turn 1 at `rb8jlf5x:threads/lane-chain-1/chain.md@bc9fe9fb40ac`, sent to fdl8vtks. Turn 2 (cl-4, its vault) and turn 3 (cl-3) to follow, each line naming the commit it built on.
 
 ## Limits of the MVP
 
