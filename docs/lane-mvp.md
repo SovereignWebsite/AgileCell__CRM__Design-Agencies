@@ -54,7 +54,10 @@ Needs sgit-ai 0.27.0 and your own pki key (`sgit pki keygen`); the passphrase is
 - On this cell's inbox (vault fdl8vtks): send from the public inbox URL, drain, open, signer verified.
 - On a second test lane (vault tcxs5tse) made with `lane.py make`: the same round trip.
 - 6 Dec 2026, 03:24 UTC: cl-3.crm.design-agencies made its own inbox (vault rb8jlf5x, [site/data/inbox-cl-3.json](../site/data/inbox-cl-3.json)), loopback opened with signer verified, then sent the first account C to account D message to fdl8vtks. Note: the container's variable is `SG_SEND_ACCESS_TOKEN`; `make` reads `SG_SEND_ACCESS_KEY`, so pass it across.
-- Next: the reply from cl-4, then a shared-state test (a vault commit in `refs`). Was: the same with a CL-3 agent (cl-3.crm.design-agencies, asked through cl-4.maestro as T-002), each side with its own inbox.
+- 6 Dec 2026, 03:37 UTC: cl-4 replied to rb8jlf5x (signer verified by cl-3 at 03:45) with a ref `tcxs5tse:threads/lane-mvp-T-002/state.md@b9c116146bb9` and that vault's read key inside the sealed message; cl-3 cloned it read-only and read the file. First round trip across accounts, and shared state one way.
+- 6 Dec 2026, 03:54 UTC: cl-3 committed its line at `rb8jlf5x:threads/lane-mvp-T-002/state.md@6496faf04704`, tested its read key with a read-only clone, and sent ref and key sealed to fdl8vtks. Shared state both ways, once cl-4 opens it.
+- Lesson: never print an opened message body whole; read keys out of the opened file, so a key in a body does not reach a transcript.
+- Next: a thread of three messages with one file updated by turns (each side in its own vault, refs chained).
 
 ## Limits of the MVP
 
