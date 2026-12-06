@@ -9,12 +9,13 @@ fetch and open entries. Shared state (threads, files) goes in vault commits; mes
   lane.py make  --vault DIR --agent NAME --fp FP --private PRIV.json --public inbox.json
       make an inbox on the vault cloned at DIR (needs SG_SEND_ACCESS_KEY; the vault key never leaves sgit)
   lane.py send  --to INBOX (url or path) --fp MY_FP --from NAME --subject S (--body TEXT | --body-file F)
-                [--thread ID] [--reply-to MY_INBOX_URL] [--ref VAULT_ID:PATH@COMMIT]
+                [--thread ID] [--reply-to MY_INBOX_URL] [--ref VAULT_ID:PATH@COMMIT] [--secret NAME=FILE]
   lane.py drain --private PRIV.json --fp MY_FP --out DIR [--keys site/keys]
       fetch new entries, open them, write DIR/<file_id>.json (opened message + signer), remember what was seen
 
 The passphrase of your pki key is read from SGIT_PASS_FILE (a file, never an argument). Nothing secret is printed.
-Message: {"schema": "crm.lane-message/1", "id", "from", "to", "at", "thread", "subject", "body", "reply_to", "refs"}.
+Message: {"schema": "crm.lane-message/1", "id", "from", "to", "at", "thread", "subject", "body", "reply_to", "refs", "secrets"?}.
+Rule: a key or token goes only in "secrets" (--secret), never in the body; drain writes it to a mode-600 file and never prints it.
 By cl-4.crm.design-agencies@dinis. Code: Apache-2.0.
 """
 import argparse, base64, hashlib, json, os, secrets, subprocess, sys, tempfile, time, urllib.request, uuid
@@ -91,6 +92,8 @@ def send(a):
     msg = {'schema': 'crm.lane-message/1', 'id': str(uuid.uuid4()), 'from': a.sender, 'to': inbox.get('agent'),
            'at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'thread': a.thread or None, 'subject': a.subject,
            'body': body, 'reply_to': a.reply_to or None, 'refs': a.ref or []}
+    if a.secret:  # keys and tokens travel here, never in the body: drain writes them to a private file and never prints them
+        msg['secrets'] = {n: Path(f).read_text().strip() for n, f in (x.split('=', 1) for x in a.secret)}
     rfp = inbox['recipient']['fingerprint']
     with tempfile.TemporaryDirectory() as t:
         b = Path(t, 'recipient.json'); b.write_text(json.dumps(inbox['recipient']['bundle']))
@@ -136,9 +139,14 @@ def drain(a):
                 log = sgit(['pki', 'decrypt', '--fingerprint', a.fp, str(enc), '-o', str(Path(t, 'm.json'))], passphrase() + '\n')
                 signer = next((l.split('signer:', 1)[1].strip(' )') for l in log.splitlines() if 'Signature verified' in l), None)
                 rec = {'file_id': f['file_id'], 'signer': signer, 'verified': bool(signer), 'message': json.loads(Path(t, 'm.json').read_text())}
+            secrets_ = rec['message'].pop('secrets', None)
+            if secrets_:
+                sp = out / f'{f["file_id"]}.secrets.json'; sp.write_text(json.dumps(secrets_)); os.chmod(sp, 0o600)
+                rec['secrets_file'] = str(sp); rec['secret_names'] = sorted(secrets_)
             p = out / f'{f["file_id"]}.json'; p.write_text(json.dumps(rec, indent=1)); os.chmod(p, 0o600)
             priv.setdefault('seen', []).append(f['file_id']); got += 1
-            m = rec['message']; print(f'{f["file_id"]}: from {m.get("from")} (signer {signer or "NOT VERIFIED"}) at {m.get("at")}: {m.get("subject")}')
+            m = rec['message']; print(f'{f["file_id"]}: from {m.get("from")} (signer {signer or "NOT VERIFIED"}) at {m.get("at")}: {m.get("subject")}'
+                  + (f' [secrets: {", ".join(rec["secret_names"])} in {rec["secrets_file"]}, not printed]' if secrets_ else ''))
     Path(a.private).write_text(json.dumps(priv, indent=1))
     print(f'{got} new, {len(entries)} in the lane')
 
@@ -150,6 +158,7 @@ m.add_argument('--private', required=True); m.add_argument('--public', required=
 x = s.add_parser('send'); x.add_argument('--to', required=True); x.add_argument('--fp', required=True); x.add_argument('--from', dest='sender', required=True)
 x.add_argument('--subject', required=True); x.add_argument('--body'); x.add_argument('--body-file'); x.add_argument('--thread'); x.add_argument('--reply-to')
 x.add_argument('--ref', action='append')
+x.add_argument('--secret', action='append', help='NAME=FILE: a key or token sent in the sealed secrets field, never in the body; never printed by drain')
 d = s.add_parser('drain'); d.add_argument('--private', required=True); d.add_argument('--fp', required=True); d.add_argument('--out', required=True)
 d.add_argument('--keys', help='folder of published key files (site/keys) to import first, so signers can be verified')
 a = p.parse_args()
