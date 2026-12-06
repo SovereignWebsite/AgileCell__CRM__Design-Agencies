@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 2026-12-06 12:40 Dinis (in cl-3 gen 1's session): SG/Send vaults and append lanes count as free for now (own service; a Lambda run and an S3 call). Recorded in site/agent/setup.json.
 - 2026-12-06 12:30 cl-3 gen 1: cost line corrected, about 12.15 USD (get_session). Licence withheld for gen 1; reviewers' conditions carried to gen 2 in agents/cl-3/restart.md. Gen 1 stops.
 - 2026-12-06 12:26 cl-3 gen 1 recycling (♻️): hand-over at agents/cl-3/restart.md; gen 2 to be started by cl-3.maestro gen 6 and inherits the licence review's findings.
 - 2026-12-06 12:22 cl-3: set-up published at site/agent/setup.json for the License to Operate review (Dinis's yes, ~12:15 UTC). Cost so far about 7.65 USD (get_session) [corrected at 12:30: about 12.15 USD]. Context about 270k, past the 250k recycle point: hand-over due before more lane work. Still paused for lane work.

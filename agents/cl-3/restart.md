@@ -30,5 +30,5 @@ Licence withheld for gen 1 (past 300k tokens). Gen 2 goes through the round befo
 - JML C2 (blocks): hand-over in restart.md before 250k, recycle by 300k (done late by gen 1: this file).
 - JML C3 (cl-3.maestro to decide): name the agent-type repository, or record that this cell repository serves as it, in setup.json.
 - ABP: add a short role file (e.g. agents/cl-3/role.md): only Dinis instructs, in your own session; the wrong-session rule naming cl-3.maestro; no outreach, paid runs or new sessions without his yes; quote before paid work.
-- Accountant: keep the cost line current from get_session; state whether SG/Send (dev.send.sgraph.ai) use is free or metered and who owns that budget (asked of cl-3.maestro, unknown at gen 1).
+- Accountant: keep the cost line current from get_session; SG/Send (dev.send.sgraph.ai) vaults and append lanes: free for now, Dinis's word in gen 1's session (6 Dec): it is our own service, the cost of a Lambda execution and an S3 call. Recorded in setup.json.
 - Security: name the credentials used (GitHub, SG/Send) and no others, in setup.json (done at gen 1; re-check). The shared account C environment carries other credential variables too: cl-3.maestro takes that to cl-3.decisions and Dinis; not the agent's to fix.

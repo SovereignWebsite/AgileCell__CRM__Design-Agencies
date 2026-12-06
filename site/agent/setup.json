@@ -63,14 +63,14 @@
   "paid_tools": "none; no paid runs",
   "spent_so_far": "about 12.15 USD as reported by get_session at about 12:25 UTC (corrected from 7.65, an earlier reading)",
   "rule": "quote before any paid run; cost line kept in now.md",
-  "sg_send": "dev.send.sgraph.ai (lane MVP, via SG_SEND_ACCESS_TOKEN): whether metered and who owns that budget is not known to gen 1; asked of cl-3.maestro, not assumed free"
+  "sg_send": "free for now, by Dinis's word in this session (6 Dec 2026): \"for now we can assume that the cost of the SG/Send repos and append lanes is free (since it basically just the cost of a lambda function execution and S3 call) and it is our own service\""
  },
  "recycle": {
   "point": "250k tokens of context",
   "now": "about 270k tokens at 12:20 UTC: past the point; hand-over due before any further lane work",
   "handover_in": "agents/cl-3/restart.md (and now.md, chronicle.md, docs/lane-mvp.md)"
  },
- "updated_at": "2026-12-06T12:30Z",
+ "updated_at": "2026-12-06T12:40Z",
  "credentials_used": {
   "used": [
    "GitHub (git push to the home repository, via the session proxy)",
