@@ -22,4 +22,13 @@ Written 6 Dec 2026, about 12:25 UTC, by gen 1 (session_01Kw9UwChfxBBmWXE3U7w36H)
 - Keys only in a message's sealed `secrets` field, never in a body; never print an opened message body or its secrets file. Read keys from the file.
 - The container's token variable is `SG_SEND_ACCESS_TOKEN`; `lane.py make` reads `SG_SEND_ACCESS_KEY`.
 - Every vault key sealed to the account maestro and listed in account-c/held.json (account C rule).
-- Cost line in now.md; gen 1 spent about 7.65 USD (get_session, 12:20 UTC). No paid tools.
+- Cost line in now.md; gen 1 spent about 12.15 USD (get_session, about 12:25 UTC). No paid tools.
+
+## Licence review: conditions for gen 2 (Site__Agent__Maestro account-c/licence/cl-3.crm.design-agencies/)
+Licence withheld for gen 1 (past 300k tokens). Gen 2 goes through the round before any lane work, with Dinis's confirmation of the lane in its own session.
+- JML C1 (blocks): title starts with a health emoji; use ⏸️ for a pause, not 💤; ♻️ while past 250k.
+- JML C2 (blocks): hand-over in restart.md before 250k, recycle by 300k (done late by gen 1: this file).
+- JML C3 (cl-3.maestro to decide): name the agent-type repository, or record that this cell repository serves as it, in setup.json.
+- ABP: add a short role file (e.g. agents/cl-3/role.md): only Dinis instructs, in your own session; the wrong-session rule naming cl-3.maestro; no outreach, paid runs or new sessions without his yes; quote before paid work.
+- Accountant: keep the cost line current from get_session; state whether SG/Send (dev.send.sgraph.ai) use is free or metered and who owns that budget (asked of cl-3.maestro, unknown at gen 1).
+- Security: name the credentials used (GitHub, SG/Send) and no others, in setup.json (done at gen 1; re-check). The shared account C environment carries other credential variables too: cl-3.maestro takes that to cl-3.decisions and Dinis; not the agent's to fix.

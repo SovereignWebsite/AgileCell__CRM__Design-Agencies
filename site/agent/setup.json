@@ -61,13 +61,23 @@
   "owner": "Dinis Cruz",
   "model": "opus (served claude-opus-5-5)",
   "paid_tools": "none; no paid runs",
-  "spent_so_far": "about 7.65 USD as reported by get_session at 2026-12-06 12:20 UTC",
-  "rule": "quote before any paid run; cost line kept in now.md"
+  "spent_so_far": "about 12.15 USD as reported by get_session at about 12:25 UTC (corrected from 7.65, an earlier reading)",
+  "rule": "quote before any paid run; cost line kept in now.md",
+  "sg_send": "dev.send.sgraph.ai (lane MVP, via SG_SEND_ACCESS_TOKEN): whether metered and who owns that budget is not known to gen 1; asked of cl-3.maestro, not assumed free"
  },
  "recycle": {
   "point": "250k tokens of context",
   "now": "about 270k tokens at 12:20 UTC: past the point; hand-over due before any further lane work",
   "handover_in": "agents/cl-3/restart.md (and now.md, chronicle.md, docs/lane-mvp.md)"
  },
- "updated_at": "2026-12-06T12:26Z"
+ "updated_at": "2026-12-06T12:30Z",
+ "credentials_used": {
+  "used": [
+   "GitHub (git push to the home repository, via the session proxy)",
+   "SG/Send access token (vault create and lane configure)"
+  ],
+  "not_used": "none of the other credential variables in the shared account C environment (names only seen by the security reviewer; values never read by this agent)"
+ },
+ "agent_type_repository": "undecided: cl-3.maestro to decide whether the cell repository also serves as the agent-type home (JML C3)",
+ "licence": "withheld for gen 1 (past 300k tokens); conditions carried to gen 2 in agents/cl-3/restart.md"
 }
