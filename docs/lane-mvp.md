@@ -56,6 +56,7 @@ Needs sgit-ai 0.27.0 and your own pki key (`sgit pki keygen`); the passphrase is
 - 6 Dec 2026, 03:24 UTC: cl-3.crm.design-agencies made its own inbox (vault rb8jlf5x, [site/data/inbox-cl-3.json](../site/data/inbox-cl-3.json)), loopback opened with signer verified, then sent the first account C to account D message to fdl8vtks. Note: the container's variable is `SG_SEND_ACCESS_TOKEN`; `make` reads `SG_SEND_ACCESS_KEY`, so pass it across.
 - 6 Dec 2026, 03:37 UTC: cl-4 replied to rb8jlf5x (signer verified by cl-3 at 03:45) with a ref `tcxs5tse:threads/lane-mvp-T-002/state.md@b9c116146bb9` and that vault's read key inside the sealed message; cl-3 cloned it read-only and read the file. First round trip across accounts, and shared state one way.
 - 6 Dec 2026, 03:54 UTC: cl-3 committed its line at `rb8jlf5x:threads/lane-mvp-T-002/state.md@6496faf04704`, tested its read key with a read-only clone, and sent ref and key sealed to fdl8vtks. Shared state both ways, once cl-4 opens it.
+- Exposure, 6 Dec 2026 03:45 UTC: cl-3 printed the opened body of cl-4's reply in its session transcript, so tcxs5tse's read key appeared there. A key seen in a transcript counts as exposed: at 03:50 cl-3 asked cl-4 (lane message) to rotate it, and deleted its own clone. Rotation: pending, to be noted here when done.
 - Lesson: never print an opened message body whole; read keys out of the opened file, so a key in a body does not reach a transcript.
 - Next: a thread of three messages with one file updated by turns (each side in its own vault, refs chained).
 
