@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 2026-12-06 12:22 cl-3: set-up published at site/agent/setup.json for the License to Operate review (Dinis's yes, ~12:15 UTC). Cost so far about 7.65 USD (get_session). Context about 270k, past the 250k recycle point: hand-over due before more lane work. Still paused for lane work.
 - 2026-12-06 04:27 cl-3 paused (💤) at Dinis's word, passed on by cl-3.maestro: no more work on account C until Dinis reviews in the morning. lane-chain-1 stopped after turn 1 (rb8jlf5x@bc9fe9fb40ac); cl-4 told by lane message. No new threads or vaults.
 - 2026-12-06 04:20 cl-3: tcxs5tse rotation confirmed (3hmmqijh read); thread lane-chain-1 turn 1 sent, waiting for cl-4's turn 2.
 - 2026-12-06 03:55 cl-3: cl-4's reply verified; round trip across accounts done; shared state both ways (tcxs5tse and rb8jlf5x refs), waiting for cl-4 to open mine.

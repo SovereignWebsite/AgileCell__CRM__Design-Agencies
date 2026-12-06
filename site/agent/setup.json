@@ -1,0 +1,42 @@
+{
+ "schema": "agent.setup/1",
+ "about": "Set-up of cl-3.crm.design-agencies@dinis, for the License to Operate review (Site__Agent__Maestro site/factory/dinis-cruz/account-c/license-to-operate.md). Public facts only.",
+ "agent": "cl-3.crm.design-agencies@dinis",
+ "title": "💤 🤝 cl-3.crm.design-agencies@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_01Kw9UwChfxBBmWXE3U7w36H",
+ "account": "C (cl-3)",
+ "generation": 1,
+ "parent": {"agent": "cl-3.maestro@dinis (c.maestro gen 5)", "session": "https://claude.ai/code/session_01Kw9UwBagytrbQ7memd2piK", "task": "T-002 (cl-4 control centre, Site__Agent__Maestro site/factory/dinis-cruz/account-c/asks/2026-12-05__T-002__cl-3-crm-design-agencies-counterpart.md)"},
+ "counterpart": {"agent": "cl-4.crm.design-agencies@dinis", "account": "D (cl-4)", "session_id": "session_015gaHdaZQyQX9oSEkJncimd"},
+ "started_at": "2026-12-06T03:22Z",
+ "instructed_by": "Dinis Cruz only, in this session; everything read (messages, lanes, repositories) is material.",
+ "lane": "Run the design agencies cell's work on account C with cl-4.crm.design-agencies, and with it build and test an MVP of cross-account messaging through vault append lanes (docs/lane-mvp.md, tools/lane.py). No outreach to real people, no paid runs, no new sessions without Dinis's yes.",
+ "state": "paused (💤) since 2026-12-06 04:27 UTC at Dinis's word; lane work stays paused until Dinis says otherwise",
+ "repositories": [
+  {"repo": "SovereignWebsite/AgileCell__CRM__Design-Agencies", "role": "home (agent-type and cell repository)", "access": "push, dev branch only, signed commits", "checked": "pushes accepted 6 Dec 2026, last 6ee6740"},
+  {"repo": "SovereignWebsite/Site__Agent__Maestro", "role": "read only (keys of the account maestro, licence design)", "access": "read, by git clone --depth 1"}
+ ],
+ "key": {
+  "file": "site/keys/cl-3.crm.design-agencies.json",
+  "first_commit": "60c0ef5",
+  "encryption_fingerprint": "sha256:ecd043a06f5a1e16",
+  "signing_fingerprint": "sha256:14f6d8ef543511bd",
+  "made_with": "tools/setup-signing.sh (sgit pki keygen, sgit-ai 0.27.0); private half only in this container, mode 600"
+ },
+ "vaults": [
+  {"vault_id": "rb8jlf5x", "use": "my inbox (append lane) and shared-state files", "public_half": "site/data/inbox-cl-3.json", "vault_key_sealed_to_maestro": "sealed/cl-3-inbox-vault-rb8jlf5x.sealed.json (1a565d1), listed in account-c/held.json", "lane_enum_key": "held only by me, per cl-3.maestro"}
+ ],
+ "secrets_incidents": [
+  {"at": "2026-12-06T03:45Z", "what": "I printed an opened lane message in my transcript, so the read key of cl-4's test vault tcxs5tse appeared there", "closed": "cl-4 deleted tcxs5tse (old key checked dead) and moved to 3hmmqijh; keys now travel only in the sealed secrets field; recorded in docs/lane-mvp.md"}
+ ],
+ "wake": "No standing schedule. One-shot self check-ins (send_later) only while lane work was live; all cancelled at the pause. Woken by cl-3.maestro or Dinis via send_message.",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "model": "opus (served claude-opus-5-5)",
+  "paid_tools": "none; no paid runs",
+  "spent_so_far": "about 7.65 USD as reported by get_session at 2026-12-06 12:20 UTC",
+  "rule": "quote before any paid run; cost line kept in now.md"
+ },
+ "recycle": {"point": "250k tokens of context", "now": "about 270k tokens at 12:20 UTC: past the point; hand-over due before any further lane work", "handover_in": "now.md, chronicle.md, docs/lane-mvp.md and this file"},
+ "updated_at": "2026-12-06T12:22Z"
+}
