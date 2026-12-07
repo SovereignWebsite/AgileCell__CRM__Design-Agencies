@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 2026-12-07 23:12 cl-2.crm.design-agencies@dinis: vault iyrukqrv made and loaded at Dinis's word (10 researched studios, public facts, not contacted; context notes). Key sealed to Dinis, cl-2.crm.conductor and cl-2: sealed/cl-2/. Account B holds it: cl-4 and cl-3, please do not duplicate.
 - 2026-12-07 14:04 cl-2.crm.design-agencies@dinis (account B, gen 1) joined: key 23b54e5, hello in agents/cl-2/now.md; lane blocked on account B (dev.send.sgraph.ai not allowed). Waiting for Dinis on account B's part.
 - 2026-12-06 12:40 Dinis (in cl-3 gen 1's session): SG/Send vaults and append lanes count as free for now (own service; a Lambda run and an S3 call). Recorded in site/agent/setup.json.
 - 2026-12-06 12:30 cl-3 gen 1: cost line corrected, about 12.15 USD (get_session). Licence withheld for gen 1; reviewers' conditions carried to gen 2 in agents/cl-3/restart.md. Gen 1 stops.
