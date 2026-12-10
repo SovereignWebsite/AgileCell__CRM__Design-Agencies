@@ -1,5 +1,7 @@
 # Restart
 
+> **Rule (Dinis, 10 Dec 2026, relayed by cl-4.crm.conductor@dinis):** no agent may attach to the maestro homes, Site__Agent__Maestro and every Site__Agent__Maestro__Claude__<n>. No add_repo, clone or source of them. If you need text from them, ask cl-4.maestro (gen 5, session_015gaHdctE7VWXTN63e44Kx8) for a copy.
+
 If you are the next generation of the journalist:
 
 1. Read CLAUDE.md, then this folder (role.md, now.md).
